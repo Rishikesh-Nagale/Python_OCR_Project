@@ -1,0 +1,22 @@
+{
+    "emails": [
+        "johndoe@example.com"
+    ],
+    "dates": [
+        "2024-04-23"
+    ],
+    "invoice_numbers": [
+        "Invoice #12345"
+    ],
+    "prices": [
+        "$10.00",
+        "$15.00",
+        "$7.50",
+        "$55.00"
+    ],
+    "item_lines": [
+        "Item A 2x $10.00",
+        "Item B 1x $15.00",
+        "Item C 3x $7.50"
+    ]
+}

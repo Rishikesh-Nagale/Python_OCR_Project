@@ -1,0 +1,12 @@
+--- output_images\page_0-image_1.png ---
+RECEIPT
+
+Invoice #12345 2024-04-23
+johndoe@example.com
+
+Item A 2x $10.00
+Item B 1x $15.00
+Item C 3x $7.50
+
+Subtotal $55.00
+
